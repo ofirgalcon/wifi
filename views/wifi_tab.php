@@ -1,4 +1,4 @@
-<h2><i class="fa fa-wifi"></i> <span data-i18n="wifi.wifiinfo"></span></h2>
+<h2 data-i18n="wifi.wifiinfo"></h2>
 <div id="wifi-content"></div>
 
 <div id="wifi-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
