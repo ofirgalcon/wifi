@@ -95,7 +95,6 @@ $(document).on('appReady', function(){
                 if (!data || !data.length) {
                     $wifiMsg.text(t('no_data'));
                     $wifiCnt.empty().hide()
-                        .removeClass('alert-danger alert-warning alert-info alert-success')
                     return;
                 }
                 
@@ -106,8 +105,6 @@ $(document).on('appReady', function(){
                 $wifiMsg.text(t('error_loading'));
                 $wifiCnt
                     .text('?')
-                    .removeClass('alert-danger alert-warning alert-info alert-success')
-                    .addClass('alert-warning')
                     
                     .css('display', '');
             }
@@ -227,15 +224,12 @@ $(document).on('appReady', function(){
         if (state === 'no wifi') {
             $wifiMsg.text(t('wifi.no_wifi_client_tab'));
             $wifiCnt.empty().hide()
-                .removeClass('alert-danger alert-warning alert-info alert-success')
             return;
         } 
         if (state === 'off') {
             $wifiMsg.text(t('wifi.off_client_tab'));
             $wifiCnt
                 .text(t('off'))
-                .removeClass('alert-danger alert-info alert-success alert-warning')
-                .addClass('alert-warning')
                 .css('display', '')
             return;
         }
@@ -258,14 +252,11 @@ $(document).on('appReady', function(){
             }
             $wifiCnt
                 .text(`${snrValue} dB`)
-                .removeClass('alert-danger alert-warning alert-info alert-success')
                 .addClass(snrClass)
                 .css('display', '')
         } else {
             $wifiCnt
                 .text(t('on'))
-                .removeClass('alert-danger alert-warning alert-info')
-                .addClass('alert-success')
                 .css('display', '')
         }
 
